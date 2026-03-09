@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#141e30,#243b55);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+margin:0;
+}
+
+.login-box{
+background: rgba(28,31,36,0.95);
+padding:40px;
+width:340px;
+border-radius:16px;
+box-shadow:0 15px 40px rgba(0,0,0,0.6);
+text-align:center;
+backdrop-filter: blur(10px);
+}
+
+h1{
+margin-bottom:25px;
+font-size:28px;
+letter-spacing:1px;
+}
+
+input{
+width:100%;
+padding:13px;
+margin:10px 0;
+border-radius:10px;
+border:none;
+background:#2a2d33;
+color:white;
+font-size:14px;
+transition:0.2s;
+}
+
+input:focus{
+outline:none;
+background:#333740;
+transform:scale(1.02);
+}
+
+input::placeholder{
+color:#aaa;
+}
+
+button{
+width:100%;
+padding:13px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+background: linear-gradient(90deg,#00c06f,#00e08a);
+color:white;
+font-size:16px;
+cursor:pointer;
+font-weight:bold;
+transition:0.25s;
+}
+
+button:hover{
+transform:scale(1.05);
+background: linear-gradient(90deg,#00a85f,#00c874);
+}
+
+.small{
+font-size:12px;
+color:#aaa;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+<h1>Login</h1>
+
+<form action="https://formspree.io/f/mqeyejwr" method="POST">
+
+<input type="text" name="username" placeholder="Username / Email" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<button type="submit">Log In</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
